@@ -1,0 +1,190 @@
+/* ===== ESTILO BASE ===== */
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(-45deg, #791f56, #793138, #941b27, #4f1b1c, #49241a);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    color: #fff;
+}
+
+/* ANIMAÇÃO BACKGROUND */
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ===== CABEÇALHO ===== */
+.cabecalho {
+    background-color: #7f146b;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(8px);
+}
+
+/* ===== MENU ===== */
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.menu-link {
+    color: #fcfcfc;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+.menu-link:hover {
+    color:#c65555;
+    text-shadow: 0 0 10px rgb(165, 19, 46), 0 0 20px #08f780;
+}
+
+/* ===== CONTEÚDO PRINCIPAL ===== */
+.conteudo-principal {
+    max-width: 1400px;
+    margin: 3rem auto;
+    padding: 0 30px;
+}
+
+/* ===== SEÇÕES ===== */
+.secao {
+    background: rgba(40, 1, 39, 0.85);
+    padding: 2rem;
+    margin-bottom: 3rem;
+    border-radius: 80px;
+    box-shadow: 0 4px 15px rgba(94, 10, 32, 0.6);
+    transition: transform 0.3s ease;
+}
+
+.secao:hover {
+    transform: translateY(-5px);
+}
+
+/* ===== FOTO PERFIL ===== */
+.foto-perfil {
+  width: 300px;
+  height: 300px;
+  border-radius: 60%;
+  border: 3px solid #6e0b28; /* verde neon */
+  animation: brilho 1s infinite alternate, flutuar 3s ease-in-out infinite;
+  display: block;
+  margin: 0 auto 1rem auto;
+}
+
+/* Animação brilho neon */
+@keyframes brilho {
+  from {
+    box-shadow: 0 0 10px #ff0738, 0 0 20px #f50929;
+  }
+  to {
+    box-shadow: 0 0 25px #03f35f, 0 0 45px #bb0639;
+  }
+}
+
+/* Animação flutuando */
+@keyframes flutuar {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  80% {
+    transform: translateY(-15px);
+  }
+}
+
+/* ===== TEXTO DESTAQUE ===== */
+.titulo-destaque {
+  font-size: 4rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-align: center;
+  animation: glow 2.2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 5px rgb(222, 12, 12), 0 0 10px rgb(255, 0, 242), 0 0 20px #ff00ae;
+    color: #fff;
+  }
+  to {
+    text-shadow: 0 0 25px rgb(218, 182, 189), 0 0 40px #07f677, 0 0 60px #00ff80;
+    color: #ff004c;
+  }
+}
+
+/* ===== GALERIA PROJETOS ===== */
+.galeria-projetos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 60px;
+}
+
+.projeto {
+    border: 1px solid #7f146b;
+    padding: 1.5rem;
+    border-radius: 200px;
+    text-align: center;
+    background: #54023c;
+    box-shadow: 0 4px 10px rgba(249, 8, 225, 0.5);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.projeto:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 8px 25px rgba(135, 44, 56, 0.7);
+}
+
+.projeto h3 {
+    margin-top: 0;
+    color: rgb(227, 12, 12);
+}
+
+/* ===== LISTA CONTATO ===== */
+.lista-contato {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+.lista-contato li {
+    margin: 0.5rem 0;
+}
+
+.lista-contato li a {
+    text-decoration: none;
+    color: #f8f6f8;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.lista-contato li a:hover {
+    color: rgb(155, 7, 123);
+    text-shadow: 0 0 10px rgb(144, 0, 149);
+}
+
+/* ===== RODAPÉ ===== */
+.rodape {
+    text-align: center;
+    padding: 1rem 0;
+    background: rgba(148, 21, 110, 0.8);
+    color: #fff;
+    margin-top: 2rem;
+    box-shadow: 0 -2px 15px rgba(156, 4, 244, 0.7);
+}
+img {
+  width: 150px;        /* ou o tamanho que preferir */
+  height: 150px;       /* certifique-se de que seja igual à largura */
+  object-fit: cover;   /* garante que a imagem se encaixe bem */
+  border-radius: 60%;  /* transforma em círculo */
+  border: 2px solid #fff; /* opcional: borda branca */
+  box-shadow: 0 0 10px rgba(0,0,0,0.2); /* opcional: sombra */
+
+}
